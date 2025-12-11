@@ -1,41 +1,41 @@
-Hi there 👋
+## About me
 
-I’m **Gianfranco San Pedro**, a 4th-year Computer Engineering student from Mar del Plata, Argentina.  
-I’m passionate about **backend development**, **distributed systems**, and **blockchain / smart contracts**.  
-I also really enjoy building **desktop applications and tools**, where I can focus on problem-solving and application logic rather than just UI.
-
----
-
-### 🎯 What I’m working on now
-
-- Taking **Distributed Systems** and other software development courses at university.  
-- Deepening my knowledge of **Solidity**, **smart-contract security**, wallets and Web3 development tooling.  
-- Strengthening my foundations in **databases**, **computer architecture** and **software design**.
+- 🎓 Senior Computer Engineering student at the **National University of Mar del Plata (FI-UNMdP), Argentina**.  
+- 💻 Passionate about **backend development**, **desktop applications** and logic-heavy systems more than pure UI work.  
+- 🔗 Very interested in **distributed systems**, **blockchain / smart contracts**, and how to build secure, reliable software end-to-end.
 
 ---
 
-### 🛠️ Tech stack & interests
+## Tech & Tools
 
 - **Languages:** Java, Python, C, Solidity, SQL  
-- **Backend / Web:** Django, REST APIs, Node/JS/TS (personal projects), Bootstrap  
-- **Desktop & tooling:** Java and Python desktop apps, small utilities and CLI tools focused on core business logic  
+- **Backend & Web:** Django, REST APIs, Node / JavaScript / TypeScript (personal projects), Bootstrap  
+- **Desktop & tooling:** Java and Python desktop apps, utilities and CLI tools focused on business logic  
 - **Blockchain:** Solidity, Foundry, Hardhat, Sepolia testnet  
-- **Data:** SQL, relational data modeling, Oracle / SQL Server (academic projects)  
-- **Other:** Git/GitHub, Docker (getting started), automated testing, object-oriented architecture and design
+- **Data & DB:** SQL, relational data modelling, Oracle / SQL Server (academic projects)  
+- **Other:** Git & GitHub, Docker (getting started), automated testing, object-oriented design and software architecture  
 
 ---
 
-### 💡 What I’d like to keep doing
+## Current focus
+
+- Taking **Distributed Systems** and advanced software development courses at university.  
+- Deepening knowledge of **Solidity**, **smart-contract security**, wallets and Web3 tooling.  
+- Strengthening foundations in **databases**, **computer architecture** and **software design**.
+
+---
+
+## Looking ahead
 
 - Designing and building **secure dApps** on Ethereum and L2s.  
-- Working on teams where I can contribute to **backend**, **databases** and **smart contracts**.  
-- Developing **logic-heavy desktop applications and tools** that solve real problems beyond the UI.  
-- Continuing to improve my **testing practices**, code quality and ability to design **maintainable software**.
+- Contributing to teams where I can work on **backend**, **databases** and **smart contracts**.  
+- Creating more **logic-heavy desktop applications and tools** that solve real problems beyond the UI.  
+- Continuously improving my **testing practices**, code quality and ability to design **maintainable systems**.
 
 ---
 
-### 📫 Contact
+## Let’s connect
 
-If you’re interested in my projects or want to talk about Solidity, backend development, desktop apps or distributed systems,  
-feel free to reach out here on GitHub or via LinkedIn 😄
-
+- 💼 LinkedIn – [_add your profile link here_  ](https://www.linkedin.com/in/gianfranco-san-pedro-069193203/)
+- 🐱 GitHub – you’re already here 🙂  
+- ✉️ Feel free to reach out about Solidity, backend, desktop apps or distributed systems!
