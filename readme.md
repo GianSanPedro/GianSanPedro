@@ -36,6 +36,6 @@
 
 ## Let’s connect
 
-- 💼 LinkedIn – [_add your profile link here_  ](https://www.linkedin.com/in/gianfranco-san-pedro-069193203/)
+- 💼 [LinkedIn](https://www.linkedin.com/in/gianfranco-san-pedro-069193203/)
 - 🐱 GitHub – you’re already here 🙂  
-- ✉️ Feel free to reach out about Solidity, backend, desktop apps or distributed systems!
+- ✉️ Email: GianSanPedro@outlook.com
