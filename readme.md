@@ -13,15 +13,7 @@
 - **Desktop & tooling:** Java and Python desktop apps, utilities and CLI tools focused on business logic  
 - **Blockchain:** Solidity, Foundry, Hardhat, Sepolia testnet  
 - **Data & DB:** SQL, relational data modelling, Oracle / SQL Server (academic projects)  
-- **Other:** Git & GitHub, Docker (getting started), automated testing, object-oriented design and software architecture  
-
----
-
-## Current focus
-
-- Taking **Distributed Systems** and advanced software development courses at university.  
-- Deepening knowledge of **Solidity**, **smart-contract security**, wallets and Web3 tooling.  
-- Strengthening foundations in **databases**, **computer architecture** and **software design**.
+- **Other:** Docker (basic), automated testing, object-oriented design and software architecture  
 
 ---
 
@@ -37,5 +29,4 @@
 ## Let’s connect
 
 - 💼 [LinkedIn](https://www.linkedin.com/in/gianfranco-san-pedro-069193203/)
-- 🐱 GitHub – you’re already here 🙂  
 - ✉️ Email: GianSanPedro@outlook.com
