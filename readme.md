@@ -27,4 +27,4 @@
 ## Let’s connect
 
 - 💼 [LinkedIn](https://www.linkedin.com/in/gianfranco-san-pedro/)
-- ✉️ Email: GianSanPedro@outlook.com
+- ✉️ Email: gianfsanpedro@gmail.com
